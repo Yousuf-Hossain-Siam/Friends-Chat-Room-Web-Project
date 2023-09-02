@@ -16,7 +16,7 @@
   },
   "scripts": {
     "devStart": "nodemon server.js",
-    "start": "node server.js"
+    "start": "node init && node server.js"
   },
   "keywords": [
     "chat",
